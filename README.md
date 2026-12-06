@@ -2,7 +2,7 @@
 
 Audio files used by the `savepet-video` plugin, published as individual files. No account and no zip needed: every file downloads directly with a plain HTTPS request.
 
-Set: `audio-2026.12.05` (36 files, 5.8 MB). Paths mirror the plugin tree (`engine/assets/...`, `episodes/music/...`).
+Set: `audio-2026.12.05` (52 files). Paths mirror the plugin tree (`engine/assets/...`, `episodes/music/...`).
 
 ## Download one file
 
@@ -13,19 +13,45 @@ https://raw.githubusercontent.com/datntfe/audio/<COMMIT>/<path>
 curl -fLO https://raw.githubusercontent.com/datntfe/audio/<COMMIT>/engine/assets/sfx/pop.wav
 ```
 
-`manifest.json` lists every file with `path`, `bytes`, `sha256` and `license`. Verify after download (`sha256sum`). The plugin does this itself: `node engine/tools/sync_audio.mjs` fetches each missing or mismatched file and checks its sha256.
+`manifest.json` lists every file with `path`, `bytes`, `sha256`, source and terms. Verify after download (`sha256sum`). The plugin does this itself: `node engine/tools/sync_audio.mjs`.
 
-## Licence and credits
+## License status
 
-All 36 files are SavePet's own work, synthesized by code (no third-party samples, no recordings, no AI-generated audio): free to use, no attribution required. Music was written with the MIT-licensed animation-studio instrument kit, (c) 2026 Afaq Rashid (MIT notice retained here).
+The project owner approved public release of all files on 07/12/2026 (chu du an duyet dua cong khai ngay 07/12/2026). **No license (CC0 or other) has been assigned to this repository yet; the owner has not decided.** Until then nothing here grants rights beyond what each source's terms allow. Provenance and terms status per file are below; entries marked UNCONFIRMED have no verified redistribution terms.
 
-| Group | Files | Origin |
+### Source 1: 8 files
+
+- Source: Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental
+- Terms: Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.
+
+| Path | Bytes | SHA-256 |
 |---|---|---|
-| music | 9 | SavePet code synthesis |
-| sfx | 24 | SavePet code synthesis |
-| demo | 3 | SavePet code synthesis |
+| `engine/assets/music/am-doi-thuong.mp3` | 1982060 | `f7cb86feb5589ff4...` |
+| `engine/assets/music/app-tuoi.mp3` | 1774700 | `1c4bac43aa1befb8...` |
+| `engine/assets/music/doan-tu-v2.mp3` | 1953836 | `128e8087b93789a5...` |
+| `engine/assets/music/meo-ro-y.mp3` | 2294828 | `026fd9240916e10a...` |
+| `engine/assets/music/nen-lang.mp3` | 2126636 | `7c9bbbbdf379e901...` |
+| `engine/assets/music/nghich-hai.mp3` | 1912940 | `7bdc52f349fc2b10...` |
+| `engine/assets/music/ruot-duoi.mp3` | 1516076 | `7b8e3475c9a76926...` |
+| `engine/assets/music/tim-kiem-v2.mp3` | 2161196 | `da2255820d355dbd...` |
 
-## Files
+### Source 2: 5 files
+
+- Source: Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark
+- Terms: Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.
+
+| Path | Bytes | SHA-256 |
+|---|---|---|
+| `engine/assets/music/calm-neutral-a.mp3` | 738477 | `34a99d71f1439686...` |
+| `engine/assets/music/calm-neutral-b.mp3` | 740205 | `ed542d1661b533c9...` |
+| `engine/assets/music/gentle-warm-b.mp3` | 740205 | `649cdf79d92d4f0f...` |
+| `engine/assets/music/soft-uplift-a.mp3` | 740205 | `b9ad47d57ec1e1b8...` |
+| `engine/assets/music/soft-uplift-b.mp3` | 630765 | `d5ff7519e7444a4c...` |
+
+### Source 3: 36 files
+
+- Source: SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid
+- Terms: SavePet's own work, free use. No formal license text chosen yet.
 
 | Path | Bytes | SHA-256 |
 |---|---|---|
@@ -66,6 +92,14 @@ All 36 files are SavePet's own work, synthesized by code (no third-party samples
 | `episodes/music/nhac_nhay_120.mp3` | 804141 | `7ea349e9f21a4ee9...` |
 | `episodes/music/nhac_ruot_duoi_144.mp3` | 675117 | `2c122383a2999b32...` |
 
-## Not in this repo
+### Source 4: 3 files
 
-The plugin's other 16 audio files (Lyria-generated music and VieNeu voice lines) are not published here because their redistribution terms are not confirmed. The plugin fetches them from its fallback source.
+- Source: VieNeu V4 text-to-speech via the project owner's account, stock voice 'Duyen Ha My', generated 2026-11-06/12
+- Terms: VieNeu voice terms not confirmed. Terms status: UNCONFIRMED.
+
+| Path | Bytes | SHA-256 |
+|---|---|---|
+| `engine/assets/voice/outro/services.mp3` | 68397 | `7ee4ce9415dcaaaf...` |
+| `engine/assets/voice/outro/stores.mp3` | 29613 | `e6cfc862ea3f2c01...` |
+| `engine/assets/voice/outro/tagline.mp3` | 54189 | `faf8354f7519b9b6...` |
+

@@ -1,259 +1,476 @@
 {
  "schema": "savepet-audio-repo-v1",
  "set": "audio-2026.12.05",
- "count": 36,
+ "count": 52,
+ "approval": "Project owner approved public release on 2026-12-07. No license has been assigned yet.",
  "files": [
+  {
+   "path": "engine/assets/music/am-doi-thuong.mp3",
+   "bytes": 1982060,
+   "sha256": "f7cb86feb5589ff463eae67fada3627971da27c1298e98201b8e436e9a4e6067",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/app-tuoi.mp3",
+   "bytes": 1774700,
+   "sha256": "1c4bac43aa1befb85351feedcecaf74f3d017232b3781371d5db5f33af8e1602",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/calm-neutral-a.mp3",
+   "bytes": 738477,
+   "sha256": "34a99d71f1439686b0978ef22caa53544a66a8d7986bac65d0d782545ec7e8da",
+   "group": "music",
+   "source": "Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark",
+   "terms": "Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/calm-neutral-b.mp3",
+   "bytes": 740205,
+   "sha256": "ed542d1661b533c92afc06d4ac2f261675b1523e8fc0fd839845d65ea9d15f49",
+   "group": "music",
+   "source": "Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark",
+   "terms": "Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/doan-tu-v2.mp3",
+   "bytes": 1953836,
+   "sha256": "128e8087b93789a5b57c2079b9c6086c8291077df0a04d731e58e2042bfd4ea1",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/gentle-warm-b.mp3",
+   "bytes": 740205,
+   "sha256": "649cdf79d92d4f0f988e058a468fb727ee9b91261de19e87610b702f33825d67",
+   "group": "music",
+   "source": "Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark",
+   "terms": "Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/meo-ro-y.mp3",
+   "bytes": 2294828,
+   "sha256": "026fd9240916e10aef15789e9b615f279d1111d691d4e7b673c47686402332ad",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
   {
    "path": "engine/assets/music/motif-buon.mp3",
    "bytes": 58796,
    "sha256": "d0a97fa2c640bce1a547ae80f115e4ecebbf27c69c399127d18308a7a2a3605e",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/motif-hai.mp3",
    "bytes": 23084,
    "sha256": "0c945cb245a0f3b1c40b261c20aa7d67b9f416023f81a18623fa977ec4af70d8",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/motif-hook-ngan.mp3",
    "bytes": 7532,
    "sha256": "6de9629d0492caf2579c4aa4539a4856e63317a26bcd5dc9f8560ce8639bd864",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/motif-hook.mp3",
    "bytes": 23084,
    "sha256": "4fe871fea31c7fe72a7e02d95c8fcea3af6e14c8300674fca42145ee2f10f32e",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/motif-ket-ngan.mp3",
    "bytes": 13292,
    "sha256": "c1f6fa227279ec244a6c67d75b12c3759af0d1423b3f9c56f71a8ddf9c697dc2",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/motif-ket.mp3",
    "bytes": 63980,
    "sha256": "c3bdeb9c17f8d66d431d7b381938fbd7af04d2c4ae723e30cdb7d04ac3ec1c25",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/nen-lang.mp3",
+   "bytes": 2126636,
+   "sha256": "7c9bbbbdf379e901002037f13b9e03e184102e99f305d722be75566b2087122c",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/nghich-hai.mp3",
+   "bytes": 1912940,
+   "sha256": "7bdc52f349fc2b106d92176835c95342419fbabc873ee8e594d298adf177b713",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
   },
   {
    "path": "engine/assets/music/nhac_fantasy_96.mp3",
    "bytes": 633165,
    "sha256": "483471dd60ee385df4d8be65d7fc4a5dde31db48f060e5952605e30428178615",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/nhac_nhay_120.mp3",
    "bytes": 670125,
    "sha256": "0b80417efc59fcd39f48d8a7f8bf9cc70826883125030688bc0f2dfa4b851e98",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/music/nhac_ruot_duoi_144.mp3",
    "bytes": 562605,
    "sha256": "def0cb35a24157dbaf3cff769df8c225451079acd95195185c290afdb127d9b1",
    "group": "music",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/ruot-duoi.mp3",
+   "bytes": 1516076,
+   "sha256": "7b8e3475c9a7692617454e73b43ebff8d21d9d01db1d7494982d4f63760a4f45",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/soft-uplift-a.mp3",
+   "bytes": 740205,
+   "sha256": "b9ad47d57ec1e1b8eabaa8be55bec831b75d6b9e417e0336ad96a37f3cc44494",
+   "group": "music",
+   "source": "Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark",
+   "terms": "Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/soft-uplift-b.mp3",
+   "bytes": 630765,
+   "sha256": "d5ff7519e7444a4c0c60161ef34c03c1651ae777ced6776cb35ca54dd38b5fe1",
+   "group": "music",
+   "source": "Google Gemini API, model lyria-3-clip-preview, 2026-08-18, instrumental, SynthID watermark",
+   "terms": "Gemini API Additional Terms, 'Use of Generated Content': Google claims no ownership; no commercial-use limit; user is responsible for use. Redistribution not addressed.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/music/tim-kiem-v2.mp3",
+   "bytes": 2161196,
+   "sha256": "da2255820d355dbdc35e1611de0cdb92cfaf93284af4ff9594cfebbb9e8ea0fa",
+   "group": "music",
+   "source": "Google Flow Music (Lyria 3.5), project owner's account, 2026-11-29, instrumental",
+   "terms": "Google general terms: Google does not claim ownership of user-created content. No separate Flow Music commercial-use terms found (checked 2026-11-29). Terms status: UNCONFIRMED.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/beam.wav",
    "bytes": 76844,
    "sha256": "7865141c154d62b4d8c84bec4fa7fac1c8c8bce2bc0d27153f5f105d7c25cf83",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/block.wav",
    "bytes": 25964,
    "sha256": "bc50e8802163b917ff755d629b62ae28fd8f43abb6d93dfd51c5ce7a8c24c036",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/boing.wav",
    "bytes": 76844,
    "sha256": "05201a45ffb47daea96361c7d879353d108b3d046d6637b40ed3daed116b2fdf",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/boing2.wav",
    "bytes": 76844,
    "sha256": "9583e6851a10907cecd4c841ef8ff1bdad382e7bcc2a43c078f238ef776367da",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/charge.wav",
    "bytes": 115244,
    "sha256": "628aafcbea88f07ac5e94e739d1a1852dd664f76e82b3c8f651c5ce5ceb45c83",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/ding.wav",
    "bytes": 96044,
    "sha256": "38af3c3694c7ca14c7550d9f1ace7484149756c46fea04e024f4bc7061383c0f",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/dun2.wav",
    "bytes": 91244,
    "sha256": "695237b8008e2006a4265b0c327620e3825726eace4868f55fd5ca9a54ef808b",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/freeze.wav",
    "bytes": 67244,
    "sha256": "f088ac1b9a622df82cd5d8cb5df54aa667c8255b053a2640f8cd879ddf0aa29c",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/launch.wav",
    "bytes": 63004,
    "sha256": "bfdbfd2c5b7d7b59a2e6e539af93e308f17cb62e48a815be869c5272c42636ee",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/magic.wav",
    "bytes": 96044,
    "sha256": "b3bd2920fcfb5819b2f8a3fc85d30f8fbb76b94559f7be7f83b6d5a39f96b896",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/magic_hit.wav",
    "bytes": 105646,
    "sha256": "b11be9de423beedb06ad3f055592c9b98ccfcea78221dd84c5397963fbf12a34",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/poof.wav",
    "bytes": 45164,
    "sha256": "f67e1221fcb855b1d1070a37e69e627097d53d428f409af65315a47957ff83dd",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/pop.wav",
    "bytes": 3884,
    "sha256": "a25bc6bb18f6d862d7381d9fba769f2e888d9573e18fb21260b87aa27b311ceb",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/punch.wav",
    "bytes": 48044,
    "sha256": "e5416a21c29edb057175c64c4501524c55b7c23826d12f816786b4a4f07703c8",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/punch_big.wav",
    "bytes": 78764,
    "sha256": "c24e16b760f0cd0cee24c9137fcf4a2340ae5d55df9fec3c1e2e9e803d6638e7",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/riser.wav",
    "bytes": 145964,
    "sha256": "94a8a0410576b56d4956038e60d9571499554d33c5057fe006ad848f827a3c18",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/shield.wav",
    "bytes": 76844,
    "sha256": "e3aeb8e4ec7beabf43ed08667d1e5c0b5a04b0f8ba5f40d9fc6b3169ddd93ad4",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/splat.wav",
    "bytes": 67244,
    "sha256": "50a6616a9e5504b6ce61814f9ac3572c467de0def1e5cc0cbacb9ec6ccdfe0d1",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/sub.wav",
    "bytes": 67244,
    "sha256": "7d40e12fbf5d22e662b7fd51d5246189bc8b302f4b646b9dce5592ec80a4a435",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/swish.wav",
    "bytes": 17324,
    "sha256": "e47ec2566667055222c529471612d10ff595c12f89f01c9e9eaacfe682e65aae",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/swish2.wav",
    "bytes": 32684,
    "sha256": "dc412d75b4c55fbd583cc04505edc70e6e70eccba5818cca230217c5ae642281",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/thud.wav",
    "bytes": 48044,
    "sha256": "216f01094b864e04479b03475e2d6c9a967eb1ef377ba4c915fad674579139d6",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/twinkle.wav",
    "bytes": 86444,
    "sha256": "bf8a68c549823f209bddbbdd1af730ee60296015f2e01d8c3973681270e96e55",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "engine/assets/sfx/whoosh.wav",
    "bytes": 30764,
    "sha256": "7ea4f3f8e428e7c28a3b79e55fe71c5639624cd370219930e3820e73430cc42b",
    "group": "sfx",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/voice/outro/services.mp3",
+   "bytes": 68397,
+   "sha256": "7ee4ce9415dcaaaf2607321aa7014b4e05b03af3bf923f19222935d577c42623",
+   "group": "voice",
+   "source": "VieNeu V4 text-to-speech via the project owner's account, stock voice 'Duyen Ha My', generated 2026-11-06/12",
+   "terms": "VieNeu voice terms not confirmed. Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/voice/outro/stores.mp3",
+   "bytes": 29613,
+   "sha256": "e6cfc862ea3f2c015ff4365fe70ec1cfbcd7168be177665b8d549c2b9ceebbff",
+   "group": "voice",
+   "source": "VieNeu V4 text-to-speech via the project owner's account, stock voice 'Duyen Ha My', generated 2026-11-06/12",
+   "terms": "VieNeu voice terms not confirmed. Terms status: UNCONFIRMED.",
+   "license": null
+  },
+  {
+   "path": "engine/assets/voice/outro/tagline.mp3",
+   "bytes": 54189,
+   "sha256": "faf8354f7519b9b6503c9d0dde4df17b7c249f2046c9eaaf6c53de8ef4bcf23b",
+   "group": "voice",
+   "source": "VieNeu V4 text-to-speech via the project owner's account, stock voice 'Duyen Ha My', generated 2026-11-06/12",
+   "terms": "VieNeu voice terms not confirmed. Terms status: UNCONFIRMED.",
+   "license": null
   },
   {
    "path": "episodes/music/nhac_fantasy_96.mp3",
    "bytes": 759789,
    "sha256": "0aa09585b804da90bf5578fabd5afe9622ee8869841a1e72f9aac57811ac01f3",
    "group": "demo",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "episodes/music/nhac_nhay_120.mp3",
    "bytes": 804141,
    "sha256": "7ea349e9f21a4ee96d1495f4db75adccd53ac26acbf0aba84647e573059b3dbd",
    "group": "demo",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   },
   {
    "path": "episodes/music/nhac_ruot_duoi_144.mp3",
    "bytes": 675117,
    "sha256": "2c122383a2999b32863057f85bbab718ce43ca5f6a617b8fb17c6cca800b0915",
    "group": "demo",
-   "license": "SavePet original work, synthesized by code (no third-party samples); free use. Music written with the MIT-licensed animation-studio instrument kit (c) 2026 Afaq Rashid."
+   "source": "SavePet, synthesized by code (no third-party samples); music uses the MIT animation-studio instrument kit (c) 2026 Afaq Rashid",
+   "terms": "SavePet's own work, free use. No formal license text chosen yet.",
+   "license": null
   }
  ]
 }
